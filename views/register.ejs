@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>
+        <%=title%>
+    </title>
+    <link rel="shortcut icon" href="/images/favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="/stylesheets/login.css">
+</head>
+
+<body>
+    <div class="container">
+        <div class="content-left">
+            <!--ExpenseX logo-->
+            <img src="/images/ExpenseX-logo.png" alt="ExpenseX-logo" class="img1" />
+            <h2>Create New Account!</h2>
+            <p>Register to get digital!</p>
+        </div>
+        <div class="content">
+            <p class="header">Register</p>
+            <% if (error && error.length> 0) { %>
+                <p class="error">
+                    <%= error.join('<br>') %>
+                </p>
+                <% } %>
+                    <form action="/register" method="post">
+                        <input type="text" placeholder="Business Name" name="username" class="detail" /><br />
+                        <input type="tel" placeholder="Phone" name="phone" class="detail" /><br />
+                        <input type="password" placeholder="Password" name="password" class="detail" />
+                        <input type="submit" class="btn int" value="Register" />
+                    </form>
+
+                    <p class="or">OR</p>
+                    <button class="btn fbk">
+                        <i class="fab fa-facebook fa-lg" style="color: white; padding-right: 10px"></i><a
+                            href="#">Continue with
+                            Facebook</a></button><br />
+                    <button class="btn ggl">
+                        <i class="fab fa-google" style="color: rgb(11, 241, 22); padding-right: 10px"></i><a
+                            href="#">Continue
+                            with Google</a>
+                    </button>
+
+                    <footer>
+                        <hr />
+                        <br>
+                        <a href="/login">Already on ExpenseX? Login</a>
+                    </footer>
+        </div>
+    </div>
+</body>
+
+</html>

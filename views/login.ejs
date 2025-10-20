@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>
+        <%=title%>
+    </title>
+    <link rel="shortcut icon" href="/images/favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="/stylesheets/login.css">
+</head>
+
+<body>
+    <div class="container">
+        <div class="content-left">
+            <!--ExpenseX logo-->
+            <img src="/images/ExpenseX-logo.png" alt="ExpenseX-logo" class="img1" />
+            <h2>Welcome Back!</h2>
+            <p>Login to continue again!</p>
+        </div>
+        <div class="content">
+            <p class="header">Login</p>
+            <% if(error.length> 0){ %>
+                <p class="error">
+                    <%= error %>
+                </p>
+                <% } %>
+                    <form action="/login" method="post">
+                        <input type="text" placeholder="Business Name" name="username" class="detail" /><br />
+                        <input type="password" placeholder="Password" name="password" class="detail" />
+                        <input type="submit" class="btn int" value="Login" />
+                    </form>
+
+                    <a href="/forgot">Forgot your password?</a>
+                    <footer>
+                        <p>
+                            By continuing, you agree to ExpenseX's
+                            <b>Terms of Service, Privacy policy.</b>
+                        </p>
+                        <hr />
+                        <a href="/register">Not on ExpenseX yet? Sign up</a>
+                    </footer>
+        </div>
+    </div>
+</body>
+
+</html>
